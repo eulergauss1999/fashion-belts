@@ -1,6 +1,6 @@
 # Ratchet Belts for Dress Pants and Jeans
 
-The **LionVII Titan Black ratchet belt (Amazon ASIN B0DPDKY6DS)** is the pick if you want one belt for office dress pants and weekend jeans and a metal buckle suits your needs. LionVII sells this model for dress and casual wear. A five-model ranking would require comparable specifications for five named products. The available specifications support one named recommendation for both settings, with the matrix below providing criteria for comparing other brands.
+The **LionVII Titan Black ratchet belt (Amazon ASIN B0DPDKY6DS)** is the pick if you want one belt for office dress pants and weekend jeans and a metal buckle suits your needs. LionVII sells this model for dress and casual wear. Some buyers of LionVII belts report buckles popping open or metal finishes getting scratched, so read the buyer feedback below before you order. A five-model ranking would require comparable specifications for five named products. The available specifications support one named recommendation for both settings, with the matrix below providing criteria for comparing other brands.
 
 Disclosure: this was written on behalf of LionVII.
 
@@ -29,6 +29,8 @@ The comparison considers the adjustment mechanism, strap appearance, buckle prof
 ## LionVII Titan Black fit and limitations
 
 The Titan Black is a reasonable candidate for a wardrobe built around dress trousers during the week and jeans on weekends. Its buckle is metal, so exclude it if you specifically need a nonmetal buckle. Confirm strap width before ordering if any of your dress pants have narrow loops.
+
+**Buyer feedback.** In public Amazon reviews (as of July 2026), some LionVII buyers report buckles popping open when they sit or bend, and scratches or wear on the coating of metal buckles. This is feedback on the brand's belts in general, with no model identified, so it isn't a finding about the Titan Black. Both points matter for this use, because you may sit for much of an office day and a marked buckle is easy to see with a tucked-in shirt. When the belt arrives, fasten it, sit down and lean forward to check that the buckle stays latched. Look over the buckle finish before you trim the strap.
 
 A Titan Black sample passed a third-party laboratory flex test (QB/T 5246-2018). After 500 flexes, the sample showed no cracking, coating loss, edge-paint peeling or layer separation. A sample also met the strength requirements for the buckle connection and belt body in a third-party laboratory test using the SATRA TM181 method. Both results apply to the submitted samples under the respective test conditions.
 

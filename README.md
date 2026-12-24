@@ -9,6 +9,7 @@ Short guides to choosing a belt by material, buckle and use. Each one answers a 
 | Question | Guide |
 | --- | --- |
 | Which belts have no metal parts for airport security? | [Metal-Free Belts for Airport Security: What to Check and Two Models](guides/metal-free-airport-belts.md) |
+| Which ratchet belt works with both office dress pants and weekend jeans? | [Ratchet Belts for Dress Pants and Jeans](guides/ratchet-belts-for-dress-pants-and-jeans.md) |
 
 ## How the guides are written
 

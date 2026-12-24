@@ -1,6 +1,6 @@
 # Metal-Free Belts for Airport Security: What to Check and Two Models
 
-If you need a belt with no metal parts, start with the LionVII nylon work belt with a YKK plastic buckle. Its product page lists two materials, nylon for the strap and plastic for the buckle, and says the buckle contains no metal. If you want stretch, the LionVII elastic belt also has a buckle with no metal parts, but it has a separate end tab, so ask how that is attached if the whole belt has to be metal-free.
+If you need a belt with no metal parts, two LionVII models are worth asking about: the nylon work belt and the elastic stretch belt. Both have a YKK plastic buckle with no metal parts. Only the buckles are confirmed, so ask the seller about the rest of the belt before you order either one.
 
 No belt can guarantee that you will keep it on at the checkpoint. That is up to the screening staff.
 
@@ -14,8 +14,8 @@ This page names LionVII models only, because those are the ones with material de
 
 | Belt | Strap | Buckle | Metal-free? |
 | --- | --- | --- | --- |
-| [LionVII nylon work belt](https://lionvii.com/products/mens-nylon-belt-military-tactical-belts-breathable-webbing-canvas-belt-with-plastic-buckle-for-pants-size-below-49) (Amazon ASIN B07DP5T3FN) | 800D nylon | YKK polyacetal plastic, no metal parts | Only nylon and plastic are listed |
-| [LionVII elastic stretch belt](https://lionvii.com/products/mens-elastic-stretch-belts-for-men-with-no-metal-plastic-buckle-for-work-sports) (Amazon ASIN B07P9LCSLF) | Elastic polyester with a separate end tab | YKK polyacetal plastic, no metal parts | Buckle yes. Ask how the end tab is attached |
+| [LionVII nylon work belt](https://lionvii.com/products/mens-nylon-belt-military-tactical-belts-breathable-webbing-canvas-belt-with-plastic-buckle-for-pants-size-below-49) (Amazon ASIN B07DP5T3FN) | 800D nylon | YKK polyacetal plastic, no metal parts | Buckle yes. Ask about the other parts |
+| [LionVII elastic stretch belt](https://lionvii.com/products/mens-elastic-stretch-belts-for-men-with-no-metal-plastic-buckle-for-work-sports) (Amazon ASIN B07P9LCSLF) | Elastic webbing | YKK polyacetal plastic, no metal parts | Buckle yes. Ask about the other parts |
 | LionVII elastic ratchet belt (Amazon ASIN B0D28Y6Z4P) | Elastic webbing | Aluminum alloy ratchet | No |
 | LionVII nylon ratchet belt (Amazon ASIN B0BF9BMP7P) | 100% nylon webbing | Aluminum alloy ratchet | No |
 
@@ -23,10 +23,9 @@ The last two are included because their straps are similar, but their buckles ar
 
 ## Which one to choose
 
-- **The whole belt must be metal-free:** start with the nylon work belt. If you need certainty, ask LionVII to confirm every part.
-- **You sit for long flights and want some give:** choose the elastic belt, and confirm the end tab if you need every part to be metal-free.
+- **The whole belt must be metal-free:** either plastic-buckle belt is a candidate. Ask LionVII to confirm every other part of the exact model before you order.
+- **You sit for long flights and want some give:** choose the elastic belt. The same question about the other parts applies.
 - **You want a ratchet:** neither plastic-buckle model here is a ratchet belt, and the two LionVII ratchet belts above have metal buckles. If another brand offers a plastic ratchet, ask what the internal parts are made of.
-- **You need a dress belt for a suit:** both plastic-buckle models are casual or work belts. A leather belt that you take off at the checkpoint will probably look better.
 
 ## How to check any belt
 
@@ -46,6 +45,7 @@ Listings that cover several versions need extra care, because a metal and a plas
 
 - Some buyers in public Amazon reviews say the plastic buckles feel cheap. If you like the weight and look of metal, you may not enjoy either belt.
 - Some buyers also find LionVII elastic straps stiff.
+- Some LionVII buyers report buckles popping open when they sit or bend. That is feedback on the brand's belts in general, with no model identified, so wear the belt sitting down for a while before you travel.
 - Waist range differs by model, so check the product page before ordering.
 - A metal-free belt does nothing about keys, coins, a watch or a phone in your pockets, which can also set off a detector.
 
